@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT LMS - Progress</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+   <aside class="sidebar">
+    <div class="logo-section">
+        <!-- Yahan h1 ki jagah Image laga di hai -->
+        <!-- Neeche 'src' ke andar apni logo image ka file path daal dein -->
+        <img  src="./smitlogo.png" alt="SMIT Logo" class="sidebar-logo">
+        
+        <p>Saylani Mass IT Training</p>
+    </div>
+
+    <ul class="nav-menu">
+        <li class="nav-item">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="#" class="nav-link active">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./attendence.html" class="nav-link">
+                <i class="fas fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./payment.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Payment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./assignment.html" class="nav-link">
+                <i class="fas fa-book-open"></i>
+                <span>Assignment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./quiz.html" class="nav-link">
+                <i class="fas fa-question-circle"></i>
+                <span>Quiz</span>
+            </a>
+        </li>
+    </ul>
+
+    <div class="profile-section">
+        <img src="https://picsum.photos/seed/smitstudent/100/100" alt="User Profile" class="profile-img">
+        <div class="profile-info">
+            <h4>Muhammad Yaasin</h4>
+            <span>Student</span>
+        </div>
+    </div>
+</aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+        
+        <!-- TOP NAVBAR -->
+        <nav class="top-navbar">
+            <div >
+                <!-- <i class="fas fa-search" style="color: #aaa;"></i> -->
+                <!-- <input type="text" placeholder="Search topics..."> -->
+            </div>
+
+            <div class="user-profile-mini">
+                <img src="https://picsum.photos/seed/smituser/100/100" alt="User">
+                <span>M. Ya...</span>
+            </div>
+        </nav>
+
+        <!-- PROGRESS CONTENT -->
+        <main class="content-area">
+            
+            <!-- Breadcrumbs -->
+            <div class="breadcrumbs">
+                Home <i class="fas fa-chevron-right"></i> 
+                <span>Modern Web Application Development</span> <i class="fas fa-chevron-right"></i> 
+                <span style="color: var(--primary-color);">Progress</span>
+            </div>
+
+            <!-- Overall Stats Summary -->
+            <div class="overall-stats">
+                <div class="stat-box">
+                    <div>
+                        <h3>76</h3>
+                        <p>Total Topics</p>
+                    </div>
+                    <i class="fas fa-list-ul icon"></i>
+                </div>
+                <div class="stat-box">
+                    <div>
+                        <h3 style="color: var(--success-color);">15</h3>
+                        <p>Completed</p>
+                    </div>
+                    <i class="fas fa-check-circle icon" style="color: var(--success-color);"></i>
+                </div>
+                <div class="stat-box">
+                    <div>
+                        <h3 style="color: #ef6c00;">61</h3>
+                        <p>Pending</p>
+                    </div>
+                    <i class="fas fa-clock icon" style="color: #ef6c00;"></i>
+                </div>
+            </div>
+
+            <!-- Main Module Section -->
+            <div class="module-card">
+                
+                <!-- Module Header & Progress -->
+                <div class="module-header">
+                    <div class="module-title">
+                        <h2>Web Designing Module</h2>
+                        <p>15 Topics • 13 Learned</p>
+                    </div>
+                    
+                    <div class="progress-circle">
+                        <span>87%</span>
+                    </div>
+                </div>
+
+                <!-- Topics List -->
+                <ul class="topics-list">
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> Introduction to Web Designing</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> HTML5 Basics</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> HTML5 Forms & Tables</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> CSS3 Fundamentals</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> CSS3 Flexbox & Grid</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> Responsive Web Design</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> Bootstrap 5 Framework</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                     <li class="topic-item">
+                        <div class="topic-name"><i class="fas fa-check-circle"></i> Git & GitHub Basics</div>
+                        <span class="badge badge-completed"><i class="fas fa-check"></i> COMPLETED</span>
+                    </li>
+                    <!-- Pending Topic Example to show difference -->
+                    <li class="topic-item">
+                        <div class="topic-name" style="color: #888;"><i class="far fa-circle" style="color: #ccc;"></i> JavaScript ES6 Features</div>
+                        <span class="badge badge-pending">PENDING</span>
+                    </li>
+                </ul>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT LMS - Quiz</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+    <div class="logo-section">
+        <!-- Yahan h1 ki jagah Image laga di hai -->
+        <!-- Neeche 'src' ke andar apni logo image ka file path daal dein -->
+        <img  src="./smitlogo.png" alt="SMIT Logo" class="sidebar-logo">
+        
+        <p>Saylani Mass IT Training</p>
+    </div>
+
+    <ul class="nav-menu">
+        <li class="nav-item">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./prograss.html" class="nav-link active">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./attendence.html" class="nav-link">
+                <i class="fas fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./payment.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Payment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./assignment.html" class="nav-link">
+                <i class="fas fa-book-open"></i>
+                <span>Assignment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="#" class="nav-link">
+                <i class="fas fa-question-circle"></i>
+                <span>Quiz</span>
+            </a>
+        </li>
+    </ul>
+
+    <div class="profile-section">
+        <img src="https://picsum.photos/seed/smitstudent/100/100" alt="User Profile" class="profile-img">
+        <div class="profile-info">
+            <h4>Muhammad Yaasin</h4>
+            <span>Student</span>
+        </div>
+    </div>
+</aside>
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+        
+        <!-- TOP NAVBAR -->
+        <nav class="top-navbar">
+            <div >
+                <!-- <i class="fas fa-search" style="color: #aaa;"></i> -->
+                <!-- <input type="text" placeholder="Search quizzes..."> -->
+            </div>
+
+            <div class="user-profile-mini">
+                <img src="https://picsum.photos/seed/smituser/100/100" alt="User">
+                <span>M. Ya...</span>
+            </div>
+        </nav>
+
+        <!-- QUIZ CONTENT -->
+        <main class="content-area">
+            
+            <!-- Header with Breadcrumbs -->
+            <div class="page-header">
+                <div class="breadcrumbs">
+                    Home <i class="fas fa-chevron-right"></i> 
+                    <span>Modern Web Application Development</span> <i class="fas fa-chevron-right"></i> 
+                    <span class="active-link">Quiz</span>
+                </div>
+                <h1 class="page-title">Quiz Portal</h1>
+            </div>
+
+            <!-- 1. Important Information Box -->
+            <div class="info-box">
+                <div class="info-title">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    Important Information
+                </div>
+                <ul class="info-list">
+                    <li><i class="fas fa-check-circle"></i> Attempt quiz in one go, do not refresh.</li>
+                    <li><i class="fas fa-check-circle"></i> Switching tabs will be recorded and monitored.</li>
+                    <li><i class="fas fa-check-circle"></i> Ensure you have a stable internet connection.</li>
+                    <li><i class="fas fa-check-circle"></i> Open quiz in full screen mode for better experience.</li>
+                </ul>
+            </div>
+
+            <!-- 2. Quiz Table -->
+            <div class="table-card">
+                <div class="table-header">
+                    Available Quizzes
+                </div>
+                <div style="overflow-x: auto;">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th>Quiz Name</th>
+                                <th class="text-center">Questions</th>
+                                <th class="text-center">Attempts</th>
+                                <th class="text-center">Score</th>
+                                <th class="text-center">Percentage</th>
+                                <th class="text-center">Status</th>
+                                <th class="text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Web Designing Module</strong><br>
+                                    <span style="font-size: 12px; color: #888;">HTML Quiz</span>
+                                </td>
+                                <td class="text-center text-bold">40</td>
+                                <td class="text-center">1 / 3</td>
+                                <td class="text-center text-bold">35</td>
+                                <td class="text-center text-bold" style="color: var(--primary-color);">88%</td>
+                                <td class="text-center">
+                                    <span class="status-badge status-passed">PASSED</span>
+                                </td>
+                                <td class="text-center">
+                                    <button class="btn-completed">Completed</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 3. Bottom Note -->
+            <div class="bottom-note">
+                <i class="fas fa-headset"></i>
+                If you are facing any issue in accessing the quiz, please contact your instructor.
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT LMS - Fee Payment</title>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+   <aside class="sidebar">
+    <div class="logo-section">
+        <!-- Yahan h1 ki jagah Image laga di hai -->
+        <!-- Neeche 'src' ke andar apni logo image ka file path daal dein -->
+        <img  src="./smitlogo.png" alt="SMIT Logo" class="sidebar-logo">
+        
+        <p>Saylani Mass IT Training</p>
+    </div>
+
+    <ul class="nav-menu">
+        <li class="nav-item">
+            <a href="index.html" class="nav-link">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./prograss.html" class="nav-link active">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./attendence.html" class="nav-link">
+                <i class="fas fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="#" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Payment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./assignment.html" class="nav-link">
+                <i class="fas fa-book-open"></i>
+                <span>Assignment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./quiz.html" class="nav-link">
+                <i class="fas fa-question-circle"></i>
+                <span>Quiz</span>
+            </a>
+        </li>
+    </ul>
+
+    <div class="profile-section">
+        <img src="https://picsum.photos/seed/smitstudent/100/100" alt="User Profile" class="profile-img">
+        <div class="profile-info">
+            <h4>Muhammad Yaasin</h4>
+            <span>Student</span>
+        </div>
+    </div>
+</aside>
+
+    <!-- MAIN WRAPPER -->
+    <div class="main-wrapper">
+        
+        <!-- TOP NAVBAR -->
+        <nav class="top-navbar">
+            <div >
+                <!-- <i class="fas fa-search" style="color: #aaa;"></i> -->
+                <!-- <input type="text" placeholder="Search payment history..."> -->
+            </div>
+
+            <div class="user-profile-mini">
+                <img src="https://picsum.photos/seed/smituser/100/100" alt="User">
+                <span>M. Yasin</span>
+            </div>
+        </nav>
+
+        <!-- PAYMENT CONTENT -->
+        <main class="content-area">
+            
+            <!-- Header with Breadcrumbs & Feedback Button -->
+            <div class="page-header">
+                <div class="breadcrumbs">
+                    Home <i class="fas fa-chevron-right"></i> 
+                    <span>Modern Web Application Development</span> <i class="fas fa-chevron-right"></i> 
+                    <span class="active-link">Fee</span>
+                </div>
+                <button class="btn-feedback">
+                    <i class="fas fa-comment-alt"></i> Feedback
+                </button>
+            </div>
+
+            <!-- 1. Payment Guide Section -->
+            <div class="payment-guide">
+                
+                <!-- Left: Instructions -->
+                <div class="instructions-card">
+                    <div class="guide-title">
+                        <i class="fas fa-mobile-alt jazz-icon"></i>
+                        JazzCash Payment Guide
+                    </div>
+                    <ol class="step-list">
+                        <li class="step-item">Open your JazzCash Mobile App.</li>
+                        <li class="step-item">Go to the "Bill Payments" section.</li>
+                        <li class="step-item">Select "Education" from the categories.</li>
+                        <li class="step-item">Select "Saylani Education" from the list.</li>
+                        <li class="step-item">Enter your Student Roll Number or CNIC.</li>
+                        <li class="step-item">Enter the payable amount.</li>
+                        <li class="step-item">Confirm the payment using your MPIN.</li>
+                    </ol>
+                </div>
+
+                <!-- Right: Phone Mockup -->
+                <!-- <div class="phone-mockup-container">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="app-header">JazzCash</div>
+                            <div class="app-list">
+                                <div class="app-item">
+                                    <i class="fas fa-bolt"></i> Electricity Bill
+                                </div>
+                                <div class="app-item">
+                                    <i class="fas fa-gas-pump"></i> Gas Bill
+                                </div>
+                                <div class="app-item active">
+                                    <i class="fas fa-graduation-cap"></i> Saylani Education
+                                    <i class="fas fa-check-circle" style="margin-left: auto; color: green;"></i>
+                                </div>
+                                <div class="app-item">
+                                    <i class="fas fa-university"></i> University Fee
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+            <!-- 2. Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn-action btn-outline">
+                    <i class="fas fa-sync-alt"></i> Refresh
+                </button>
+                <button class="btn-action btn-primary">
+                    <i class="fas fa-file-invoice"></i> Generate current month voucher
+                </button>
+            </div>
+
+            <!-- 3. Payment History Table -->
+            <div class="table-card">
+                <div class="table-header">
+                    Payment History
+                </div>
+                <table class="custom-table">
+                    <thead>
+                        <tr>
+                            <th>Month</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Voucher</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- No Records Row -->
+                        <tr>
+                            <td colspan="5" class="no-records">
+                                <i class="fas fa-inbox" style="font-size: 30px; margin-bottom: 10px; display: block; opacity: 0.5;"></i>
+                                No Payment Records
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

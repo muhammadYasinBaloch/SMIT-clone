@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMIT Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+   
+<aside class="sidebar">
+    <div class="logo-section">
+        <!-- Yahan h1 ki jagah Image laga di hai -->
+        <!-- Neeche 'src' ke andar apni logo image ka file path daal dein -->
+        <img  src="./smitlogo.png" alt="SMIT Logo" class="sidebar-logo">
+        
+        <p>Saylani Mass IT Training</p>
+    </div>
+
+    <ul class="nav-menu">
+        <li class="nav-item">
+            <a href="#" class="nav-link">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./prograss.html" class="nav-link active">
+                <i class="fas fa-chart-line"></i>
+                <span>Progress</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./attendence.html" class="nav-link">
+                <i class="fas fa-calendar-check"></i>
+                <span>Attendance</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./payment.html" class="nav-link">
+                <i class="fas fa-credit-card"></i>
+                <span>Payment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./assignment.html" class="nav-link">
+                <i class="fas fa-book-open"></i>
+                <span>Assignment</span>
+            </a>
+        </li>
+        <li class="nav-item">
+            <a href="./quiz.html" class="nav-link">
+                <i class="fas fa-question-circle"></i>
+                <span>Quiz</span>
+            </a>
+        </li>
+    </ul>
+
+    <div class="profile-section">
+        <img src="https://picsum.photos/seed/smitstudent/100/100" alt="User Profile" class="profile-img">
+        <div class="profile-info">
+            <h4>Muhammad Yaasin</h4>
+            <span>Student</span>
+        </div>
+    </div>
+</aside>
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="page-header">
+            <h2>Dashboard Overview</h2>
+        </div>
+
+        <!-- 1. Top 3 Cards -->
+        <div class="stats-grid">
+            <!-- Assignments -->
+            <div class="stat-card card-assign">
+                <div class="stat-info">
+                    <h3>22/23</h3>
+                    <p>Assignments</p>
+                </div>
+                <div class="icon-box">
+                    <i class="fas fa-book-open"></i>
+                </div>
+            </div>
+
+            <!-- Attendance -->
+            <div class="stat-card card-attend">
+                <div class="stat-info">
+                    <h3>59/60</h3>
+                    <p>Attendance</p>
+                </div>
+                <div class="icon-box">
+                    <i class="fas fa-user-check"></i>
+                </div>
+            </div>
+
+            <!-- Schedule -->
+            <div class="stat-card card-sched">
+                <div class="stat-info">
+                    <h3>Mon - Sat</h3>
+                    <span class="time-label">09:00 - 12:00</span>
+                    <p>Class Schedule</p>
+                </div>
+                <div class="icon-box">
+                    <i class="fas fa-clock"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Middle Section: Active Course & Quizzes -->
+        <div class="content-split">
+            <!-- Active Course Card -->
+            <div class="course-card">
+                <div class="course-header">
+                    <h3>Active Course</h3>
+                    <h2>Modern Web Application Development</h2>
+                </div>
+                
+                <div class="course-details">
+                    <div class="detail-item">
+                        <label>Batch</label>
+                        <span>20</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Campus</label>
+                        <span>Malir Campus</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>City</label>
+                        <span>Karachi</span>
+                    </div>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-label">
+                        <span>Course Progress</span>
+                        <span>20%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quizzes Card -->
+            <div class="quiz-card">
+                <i class="fas fa-clipboard-list quiz-icon"></i>
+                <h3>Quizzes</h3>
+                <p>No upcoming quizzes</p>
+            </div>
+        </div>
+
+        <!-- 3. Bottom Section: Fee Structure -->
+        <div class="fee-card">
+            <div class="fee-header">
+                <h3>Fee Structure</h3>
+                <span class="fee-badge">Pending</span>
+            </div>
+            <div class="empty-fee-state">
+                <i class="fas fa-receipt" style="font-size: 30px; color: #ddd; margin-bottom: 10px;"></i>
+                <p>No payment records found.</p>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
+
+
